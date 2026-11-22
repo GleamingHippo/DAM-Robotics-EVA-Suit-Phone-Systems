@@ -35,21 +35,21 @@ public final class ZenohManager implements AutoCloseable {
 
     private Session session;
 
-    public synchronized boolean isConnected() {
+    public synchronized boolean ZenohHasAOpenSession() {
         return session != null && !session.isClosed();
     }
 
     public synchronized void connect(Config config) throws Exception {
-        //Check whether a session is already connected.
-        if (isConnected()) {
+        //Check whether a session is already connected
+        if (ZenohHasAOpenSession()) {
             throw new IllegalStateException("Zenoh session is already connected!");
         }
-        //Open a new session using Zenoh.INSTANCE.open(config).
+        //Open a new session
         this.session = Zenoh.INSTANCE.open(config);
     }
 
     public synchronized Session getSession() {
-        if (!isConnected()) {
+        if (!ZenohHasAOpenSession()) {
             throw new IllegalStateException(
                     "Cannot access Zenoh session: not connected!"
             );
