@@ -8,8 +8,8 @@
         <option name="externalProjectPath" value="$PROJECT_DIR$" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$" />
-            <option value="$PROJECT_DIR$/app" />
+            <option value="/var/home/Gleaminghippo/StudioProjects/DAM-Robotics-EVA-Suit-Phone-Systems" />
+            <option value="/var/home/Gleaminghippo/StudioProjects/DAM-Robotics-EVA-Suit-Phone-Systems/app" />
           </set>
         </option>
       </GradleProjectSettings>
